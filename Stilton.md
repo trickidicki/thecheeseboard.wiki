@@ -38,5 +38,8 @@ Stilton is a PDO-accredited cheese that is only licensed to be produced by 6 dai
 ## Appelation
 * PDO
 
+## Images
+* [Wikimedia page](https://commons.wikimedia.org/w/index.php?title=Category:Blue_Stilton&oldid=68877204)
+
 ## Links
 * [Wikipedia](https://en.wikipedia.org/wiki/Stilton_cheese)
