@@ -4,7 +4,7 @@ Stilton is an English cheese, produced in two varieties: Blue, known for its cha
 Stilton has a rich, savoury, yeasty, well-balanced flavour and a buttery, crumbly texture with a long-lasting deep, mellow mouthfeel.
 
 ## Miscellaneous facts
-Stilton is a PDO-accredited cheese that is only licensed to be produced by 6 dairies in 3 English counties. Approximately 78 litres of fresh milk are used to producce an 8kg cylindrical cheese. Over 1 million Stilton truckles are produced each year.
+Stilton is a PDO-accredited cheese that is only licensed to be produced by 6 dairies in 3 English counties. Approximately 78 litres of fresh milk are used to produce an 8kg cylindrical cheese. Over 1 million Stilton truckles are produced each year.
 
 ## Milk type
 * Cow
