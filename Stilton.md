@@ -16,12 +16,14 @@ Stilton is a PDO-accredited cheese that is only licensed to be produced by 6 dai
 ## Rennet
 * Animal
 
-## Producers
+## Rind
+* Natural
 
+## Producers
 * Colston Bassett Dairy
 * Cropwell Bishop
 * Hartington Creamery
-* Long Clawson Dairy
+* [Long Clawson Dairy](https://www.clawson.co.uk/)
 * Tuxford & Tebbutt Creamery
 * Websters
 
