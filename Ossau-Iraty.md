@@ -11,7 +11,7 @@ Ossau-Iraty was granted AOC status in 1980 and is thought to be the least well k
 ## Milk type
 * Sheep
 * Raw
-* Pastuerised
+* Pasteurised
 
 ## Cheese style
 * Semi-hard
