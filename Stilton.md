@@ -8,7 +8,7 @@ Stilton is a PDO-accredited cheese that is only licensed to be produced by 6 dai
 
 ## Milk type
 * Cow
-* Pateurised
+* Pasteurised
 
 ## Cheese style
 * Blue
