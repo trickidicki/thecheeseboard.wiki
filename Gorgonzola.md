@@ -9,7 +9,7 @@ Gorgonzola is considered the King of Italian blue cheeses. Under Italian law it 
 
 ## Milk type
 * Cow
-* Pastuerised
+* Pasteurised
 
 ## Cheese style
 * Blue
