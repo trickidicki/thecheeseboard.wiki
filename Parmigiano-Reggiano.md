@@ -10,7 +10,7 @@ Parmigiano Reggiano is considered the King of all Italian cheeses. It is thought
 ## Milk type
 * Cow
 * Raw
-* Pastuerised
+* Pasteurised
 
 ## Cheese style
 * Hard
