@@ -11,5 +11,5 @@
 * Muscat
 * Madeira
 
-## Goes with
+## Accompanies
 * Blue
